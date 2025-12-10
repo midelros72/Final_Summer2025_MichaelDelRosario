@@ -1,0 +1,81 @@
+/* ===== Root & Fonts ===== */
+.root {
+    -fx-font-family: "Segoe UI", Arial;
+    -fx-font-size: 13px;
+    -fx-background-color: #f7f7f7;
+}
+
+/* ===== Header ===== */
+.header {
+    -fx-background-color: black;
+    -fx-padding: 15;
+}
+
+.header-label {
+    -fx-text-fill: white;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+/* ===== Section Headers ===== */
+.section-title {
+    -fx-background-color: black;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 6 10;
+}
+
+/* ===== Labels ===== */
+.label {
+    -fx-font-weight: bold;
+}
+
+/* ===== Input Controls ===== */
+.text-field, .combo-box, .date-picker {
+    -fx-pref-height: 28;
+    -fx-background-radius: 4;
+}
+
+.text-area {
+    -fx-pref-row-count: 3;
+}
+
+/* ===== Invalid Fields ===== */
+.error {
+    -fx-border-color: red;
+    -fx-border-width: 2;
+}
+
+/* ===== Buttons ===== */
+.button {
+    -fx-background-color: black;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 8 20;
+}
+
+.button:hover {
+    -fx-background-color: #333333;
+}
+
+.company-name {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;      /* ✅ make visible */
+}
+
+.company-sub {
+    -fx-font-size: 12px;
+    -fx-text-fill: white;      /* ✅ make visible */
+}
+
+.header-label {
+    -fx-text-fill: white;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.error-field {
+    -fx-border-color: red;
+    -fx-border-width: 2;
+}
